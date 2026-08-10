@@ -124,7 +124,7 @@ The system provides a simple web interface so users can perform AI-based detecti
                   ┌───────────────────────┐
                   │       Report          │
                   └───────────────────────┘
----
+```
 ---
 
 ## 🛠️ Technology Stack
