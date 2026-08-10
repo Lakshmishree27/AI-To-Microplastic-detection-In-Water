@@ -2,7 +2,7 @@
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Microplastic pollution is a growing environmental concern. Microplastics are tiny plastic particles, generally smaller than 5 mm, that can be found in rivers, lakes, oceans, drinking water, and other aquatic environments.
 
@@ -16,7 +16,7 @@ The project aims to make microplastic detection faster, more accessible, automat
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 The main objectives of this project are:
 
@@ -32,33 +32,33 @@ The main objectives of this project are:
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 🔐 User Registration and Login
+###  User Registration and Login
 
 Users can register and log in to access the application.
 
-### 🖼️ Image Upload
+###  Image Upload
 
 Users can upload microscopic water sample images for analysis.
 
-### 🤖 AI-Based Detection
+###  AI-Based Detection
 
 The trained **YOLOv8 deep learning model** detects potential microplastic particles in uploaded images.
 
-### 📦 Bounding Box Detection
+###  Bounding Box Detection
 
 Detected particles are highlighted using bounding boxes.
 
-### 🔢 Particle Counting
+###  Particle Counting
 
 The system automatically counts detected microplastic particles.
 
-### 🎯 Confidence Scores
+###  Confidence Scores
 
 The model provides confidence/probability scores for detected particles.
 
-### 📊 Detection Summary
+### Detection Summary
 
 The application provides information such as:
 
@@ -68,17 +68,17 @@ The application provides information such as:
 - Confidence values
 - Detection table
 
-### 📄 Automated Reporting
+###  Automated Reporting
 
 Detection results can be summarized into reports for documentation and analysis.
 
-### 🌐 Streamlit Web Application
+###  Streamlit Web Application
 
 The system provides a simple web interface so users can perform AI-based detection without directly interacting with the machine learning model.
 
 ---
 
-## 🧠 System Workflow
+##  System Workflow
 
 ```text
                   ┌───────────────────────┐
@@ -225,7 +225,7 @@ The system generates a detection summary containing the analysis results and par
 
 ---
 
-## 🤖 YOLOv8 Model
+##  YOLOv8 Model
 
 The project uses **YOLOv8 (You Only Look Once)** as the deep learning object detection model.
 
@@ -258,17 +258,17 @@ The reported results also indicate that automated image detection reduces manual
 
 ---
 
-## 🖥️ Application Features
+##  Application Features
 
-### 🔐 Register / Login
+###  Register / Login
 
 Provides user registration and login functionality.
 
-### 🏠 Home
+###  Home
 
 Provides an overview of the application and navigation to the main detection features.
 
-### 📚 About Microplastics
+###  About Microplastics
 
 Provides information about:
 
@@ -277,11 +277,11 @@ Provides information about:
 - Environmental impact
 - Health concerns
 
-### 📤 Upload
+###  Upload
 
 Allows users to upload water sample images for AI-based detection.
 
-### 📊 Detection Summary
+###  Detection Summary
 
 Displays detection results including:
 
@@ -319,7 +319,7 @@ Displays detection results including:
 
 ---
 
-## 💻 Software Requirements
+##  Software Requirements
 
 - Windows 10/11 64-bit
 - Python 3.8 – 3.12
@@ -333,9 +333,4 @@ Displays detection results including:
 
 ---
 
-## 🚀 Installation
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
